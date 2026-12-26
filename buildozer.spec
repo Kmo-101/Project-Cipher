@@ -1,5 +1,6 @@
 
 [app]
+android.skip_update = True
 
 title = Cipher Nexus
 package.name = ciphernexus
