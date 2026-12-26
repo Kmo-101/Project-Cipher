@@ -1,6 +1,5 @@
 
 [app]
-android.skip_update = True
 
 title = Cipher Nexus
 package.name = ciphernexus
@@ -19,6 +18,7 @@ fullscreen = 0
 android.minapi = 23
 android.api = 35
 android.build_tools_version = 35.0.0
+android.skip_update = True
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 
