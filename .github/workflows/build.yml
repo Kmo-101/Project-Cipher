@@ -43,7 +43,7 @@ jobs:
           python -m pip install --upgrade pip setuptools wheel
           python -m pip install buildozer cython==0.29.36
 
-            - name: Install Android SDK packages
+      - name: Install Android SDK packages
         run: |
           SDKMANAGER="$HOME/.buildozer/android/platform/android-sdk/cmdline-tools/latest/bin/sdkmanager"
           yes | "$SDKMANAGER" --sdk_root="$HOME/.buildozer/android/platform/android-sdk" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
