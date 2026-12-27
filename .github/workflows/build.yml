@@ -51,6 +51,12 @@ jobs:
       - name: Install Android SDK packages
         run: |
           sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Fix Buildozer SDK compatibility
+        run: |
+          SDK_ROOT="/usr/local/lib/android/sdk"
+          mkdir -p "$SDK_ROOT/tools/bin"
+          ln -sf "$SDK_ROOT/cmdline-tools/16.0/bin/sdkmanager" "$SDK_ROOT/tools/bin/sdkmanager"
       - name: Build Android APK
         run: |
           yes | buildozer android debug
